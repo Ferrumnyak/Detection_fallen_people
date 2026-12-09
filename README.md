@@ -39,7 +39,7 @@ curl.exe -F "file=@examples/fall.jpg" http://localhost:8000/predict
 
 ## Как повторить обучение
 
-Распакуйте `FPDS_dataset.zip` в папку проекта. В результате должен появиться путь `FPDS_dataset/FPDS/split1/`. Затем выполните три команды. Они запускают MLflow, готовят кадры и разметку, а потом запускают обучение. [Страница авторов FPDS](https://gram.web.uah.es/data/datasets/fpds/index.html)
+Распакуйте `FPDS_dataset.zip` в папку проекта. В результате должен появиться путь `FPDS_dataset/FPDS/split1/`. Затем выполните три команды. Они запускают MLflow, готовят кадры и разметку, а потом запускают обучение.
 
 ```powershell
 docker compose up -d --build --wait tracker
